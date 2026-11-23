@@ -10,7 +10,7 @@
 #include <unistd.h>
 
 #define SCREEN_WIDTH 500
-#define SCREEN_HEIGHT 800
+#define SCREEN_HEIGHT 600
 #define TRUCK_SPEED 5
 #define ROAD_SCROLL_SPEED 4
 #define ROAD_LEFT_BOUND 90
