@@ -22,6 +22,17 @@ Drive back along the route, **dodge the oncoming cars**, and **collect the bread
 
 **Mission 1:** collect **100 bread** without crashing.
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/start.png" alt="Start screen" width="400">
+  &nbsp;
+  <img src="screenshots/game-over.png" alt="Game over screen" width="400">
+</p>
+<p align="center">
+  <em>Start screen &nbsp;·&nbsp; Game over</em>
+</p>
+
 ## 🎮 Controls
 
 | Key | Action |
@@ -72,6 +83,7 @@ The game loads its assets from the same folder as the executable, so it can be l
 ├── arcade.ttf        # UI font
 ├── music.wav         # background music
 ├── sound.wav         # pickup sound effect
+├── screenshots/      # README images
 └── about/            # game lore
 ```
 
